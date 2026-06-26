@@ -1,0 +1,16 @@
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, 'Helvetica Neue', sans-serif;
+    background: #f4f6fa;
+}
+
+.page-wrap {
+    min-height: 100vh;
+    padding: 24px;
+}

@@ -1,0 +1,48 @@
+<mat-toolbar color="primary">
+    <span>Task Reports</span>
+    <span class="toolbar-spacer"></span>
+    <button mat-button (click)="goToDashboard()">Dashboard</button>
+    <button mat-button (click)="onChangePassword()">Change Password</button>
+    <button mat-button (click)="onLogout()">Logout</button>
+</mat-toolbar>
+
+<div class="page-wrap reports-wrap">
+    <h2 class="reports-title">Task Reports</h2>
+
+    @if (loading()) {
+    <div class="loading-wrap">
+        <mat-spinner diameter="36"></mat-spinner>
+    </div>
+    } @else {
+    <div class="reports-grid">
+        <mat-card class="report-card">
+            <mat-card-content>
+                <div class="card-label">Total Tasks</div>
+                <div class="card-value">{{ tasks().length }}</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="report-card">
+            <mat-card-content>
+                <div class="card-label">Completion Rate</div>
+                <div class="card-value">{{ completionPercentage() }}%</div>
+                <mat-progress-bar mode="determinate" [value]="completionPercentage()"></mat-progress-bar>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="report-card full-width">
+            <mat-card-content>
+                <div class="card-label">Tasks by First Letter</div>
+                <div class="letters-wrap">
+                    @for (entry of tasksByTitle() | keyvalue; track entry.key) {
+                    <div class="letter-item">
+                        <div class="letter-key">{{ entry.key }}</div>
+                        <div class="letter-value">{{ entry.value }}</div>
+                    </div>
+                    }
+                </div>
+            </mat-card-content>
+        </mat-card>
+    </div>
+    }
+</div>

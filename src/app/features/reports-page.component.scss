@@ -1,0 +1,63 @@
+.toolbar-spacer {
+    flex: 1 1 auto;
+}
+
+.reports-wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.reports-title {
+    margin: 0 0 16px;
+}
+
+.loading-wrap {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.reports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+}
+
+.report-card {
+    min-height: 120px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.card-label {
+    color: #607d8b;
+    margin-bottom: 8px;
+}
+
+.card-value {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.letters-wrap {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.letter-item {
+    min-width: 60px;
+    text-align: center;
+}
+
+.letter-key {
+    color: #607d8b;
+}
+
+.letter-value {
+    font-size: 1.3rem;
+    font-weight: 600;
+}

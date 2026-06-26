@@ -1,0 +1,91 @@
+.toolbar-spacer {
+    flex: 1 1 auto;
+}
+
+.dashboard-wrap {
+    padding-top: 12px;
+}
+
+.create-card,
+.tasks-card {
+    padding: 12px;
+}
+
+.create-card {
+    margin-bottom: 12px;
+}
+
+.create-row,
+.filters-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.create-title-field {
+    min-width: 220px;
+    flex: 1 1 220px;
+}
+
+.filter-sm {
+    min-width: 170px;
+}
+
+.filter-xs {
+    min-width: 130px;
+}
+
+.error-text {
+    color: #d32f2f;
+    margin-top: 8px;
+}
+
+.loading-wrap {
+    display: flex;
+    justify-content: center;
+    padding: 24px;
+}
+
+.empty-text {
+    text-align: center;
+    color: #546e7a;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid #eceff1;
+    border-radius: 8px;
+}
+
+.tasks-table {
+    width: 100%;
+}
+
+.tasks-table th {
+    background: #f7fafc;
+    font-weight: 600;
+}
+
+.tasks-table td,
+.tasks-table th {
+    white-space: nowrap;
+}
+
+.task-status {
+    color: #607d8b;
+}
+
+.pagination-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pagination-actions {
+    display: flex;
+    gap: 8px;
+}
